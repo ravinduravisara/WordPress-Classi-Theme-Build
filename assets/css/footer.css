@@ -1,0 +1,166 @@
+/* Footer (split from main.css) */
+
+.site-footer {
+    background: #f3faf5;
+    padding-top: 80px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr 1.2fr;
+    gap: 50px;
+}
+
+.footer-grid h3 {
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+.footer-menu {
+    list-style: none;
+}
+
+.footer-menu li {
+    margin-bottom: 12px;
+}
+
+.copyright {
+    background: #0e2b28;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+}
+
+/* Footer */
+.site-footer {
+    background: #f3faf5;
+    color: #17302d;
+    padding-top: 80px;
+}
+
+.footer-wrapper {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1.2fr 1.3fr;
+    gap: 45px;
+}
+
+.footer-logo img {
+    width: 190px;
+    height: auto;
+}
+
+.footer-column h3 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    line-height: 1.2;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+}
+
+.footer-menu {
+    list-style: none;
+}
+
+.footer-menu li {
+    margin-bottom: 14px;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.footer-menu a {
+    color: #17302d;
+}
+
+.footer-menu a:hover {
+    color: #168018;
+}
+
+.footer-bottom {
+    background: #0e2b28;
+    color: #ffffff;
+    text-align: center;
+    padding: 24px 15px;
+    margin-top: 70px;
+}
+
+/* Footer Hover Animations */
+.footer-column h3 {
+    position: relative;
+    display: inline-block;
+    transition: color 0.35s ease, transform 0.35s ease;
+}
+
+.footer-column h3::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    width: 0;
+    height: 2px;
+    background: #168018;
+    transition: width 0.35s ease;
+}
+
+.footer-column:hover h3 {
+    color: #168018;
+    transform: translateY(-4px);
+}
+
+.footer-column:hover h3::after {
+    width: 100%;
+}
+
+.footer-menu li {
+    transition: transform 0.3s ease;
+}
+
+.footer-menu li:hover {
+    transform: translateX(10px);
+}
+
+.footer-menu li a {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.footer-menu li a:hover {
+    color: #168018;
+}
+
+.footer-menu li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
+    background: #168018;
+    transition: width 0.3s ease;
+}
+
+.footer-menu li a:hover::after {
+    width: 100%;
+}
+
+.footer-column p,
+.footer-column li {
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-column li:hover {
+    color: #168018;
+}
+
+.footer-bottom a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-bottom a:hover {
+    color: #168018;
+    text-decoration: none;
+}

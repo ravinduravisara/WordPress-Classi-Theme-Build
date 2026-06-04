@@ -1,0 +1,724 @@
+/* Home / sections (split from main.css) */
+
+.hero {
+    min-height: 760px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(8, 38, 35, 0.65);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 64px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.hero-buttons {
+    margin-top: 45px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.about-section,
+.services-section,
+.contact-section,
+.form-section {
+    padding: 100px 0;
+}
+
+.about-grid,
+.why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.section-label {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 15px;
+}
+
+.about-text h2,
+.section-heading h2,
+.why-text h2 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin: 20px 0 30px;
+}
+
+.about-images img {
+    width: 100%;
+    border-radius: 25px;
+    margin-bottom: 30px;
+}
+
+.services-section {
+    background: #f3faf5;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 70px;
+}
+
+.service-card {
+    background: white;
+    padding: 28px;
+    border-radius: 22px;
+}
+
+.service-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.service-card h3 {
+    font-size: 28px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.why-section {
+    background: #0e2b28;
+    color: white;
+    padding: 100px 0;
+}
+
+.why-item {
+    padding: 30px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.why-item h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.why-image img {
+    width: 100%;
+    border-radius: 25px;
+}
+
+.cta-section {
+    padding: 90px 0;
+    text-align: center;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/*hero*/
+.hero-section {
+    min-height: 760px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(8, 38, 35, 0.65);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: #ffffff;
+    max-width: 1100px;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 68px;
+    line-height: 1.25;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+/* Hero Buttons */
+.hero-buttons {
+    margin-top: 45px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+}
+
+.hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 230px;
+    height: 54px;
+    padding: 0 28px;
+    border-radius: 999px;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+    transition: all 0.35s ease;
+}
+
+.green-btn {
+    background: #168018;
+    color: #ffffff;
+    border: 4px solid #168018;
+}
+
+.outline-btn {
+    background: transparent;
+    color: #ffffff;
+    border: 4px solid #ffffff;
+}
+
+.hero-btn:hover {
+    transform: translateY(-5px) scale(1.03);
+}
+
+.green-btn:hover {
+    background: #0e6411;
+    border-color: #0e6411;
+}
+
+.outline-btn:hover {
+    background: #ffffff;
+    color: #168018;
+}
+/* Our Services */
+.green-btn,
+.btn-green {
+    background: #168018;
+    color: #ffffff;
+    border: 2px solid #168018;
+}
+
+/* Call Us Now - no background */
+.outline-btn,
+.btn-outline {
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
+
+/* Hover animation */
+.hero-btn:hover,
+.hero-buttons .btn:hover {
+    transform: translateY(-7px) scale(1.04);
+}
+
+/* Green button hover */
+.green-btn:hover,
+.btn-green:hover {
+    background: #0e6411;
+    border-color: #0e6411;
+    box-shadow: 0 18px 38px rgba(22, 128, 24, 0.45);
+}
+
+/* Call button hover */
+.outline-btn:hover,
+.btn-outline:hover {
+    background: #ffffff;
+    color: #168018;
+    box-shadow: 0 18px 38px rgba(255, 255, 255, 0.25);
+}
+
+/* Shine animation */
+.hero-btn::after,
+.hero-buttons .btn::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -80%;
+    width: 55%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255, 255, 255, 0.45),
+        transparent
+    );
+    transform: skewX(-20deg);
+    transition: left 0.7s ease;
+}
+
+.hero-btn:hover::after,
+.hero-buttons .btn:hover::after {
+    left: 130%;
+}
+
+/* About Section */
+.about-section {
+    padding: 110px 0;
+    background: #ffffff;
+}
+
+.about-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.about-content h2 {
+    font-family: Georgia, serif;
+    font-size: 54px;
+    line-height: 1.25;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+.about-content p {
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 24px;
+    color: #243936;
+}
+
+.about-highlight {
+    font-weight: 700;
+    font-style: italic;
+}
+
+.about-images {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.image-placeholder {
+    width: 100%;
+    background: #dfe9e4;
+    border: 2px dashed #168018;
+    color: #17302d;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.large-placeholder {
+    height: 260px;
+}
+
+.small-placeholder {
+    height: 360px;
+}
+
+/* Services Section */
+.services-section {
+    padding: 110px 0;
+    background: #f3faf5;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 54px;
+    line-height: 1.2;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #17302d;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+}
+
+.service-card {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 24px;
+    min-height: 520px;
+}
+
+.service-image-placeholder {
+    height: 230px;
+    background: #dfe9e4;
+    border: 2px dashed #168018;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    margin-bottom: 28px;
+}
+
+.service-card h3 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    line-height: 1.25;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+    color: #17302d;
+}
+
+.service-card p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #243936;
+}
+
+/* Why Choose Us Section */
+.why-section {
+    background: #0e2b28;
+    padding: 110px 0;
+    color: #ffffff;
+}
+
+.why-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.light-title {
+    color: #ffffff;
+}
+
+.why-content h2 {
+    font-family: Georgia, serif;
+    font-size: 54px;
+    line-height: 1.25;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 55px;
+}
+
+.why-item {
+    display: flex;
+    gap: 24px;
+    padding: 28px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.why-icon {
+    color: #168018;
+    font-size: 58px;
+    line-height: 1;
+    font-weight: 700;
+}
+
+.why-item h3 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.why-item p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e8f1ee;
+}
+
+.why-image-placeholder {
+    width: 100%;
+    height: 620px;
+    background: #dfe9e4;
+    border: 2px dashed #168018;
+    border-radius: 26px;
+    color: #17302d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+/* CTA Section */
+.cta-section {
+    position: relative;
+    padding: 100px 0;
+    background: #0e2b28;
+    text-align: center;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.cta-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(8, 38, 35, 0.65);
+}
+
+.cta-content {
+    position: relative;
+    z-index: 2;
+}
+
+.cta-content h2 {
+    font-family: Georgia, serif;
+    font-size: 54px;
+    line-height: 1.2;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin: 20px 0 35px;
+}
+
+/* Service Card Hover Animation */
+.service-card {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    overflow: hidden;
+}
+
+.service-card:hover {
+    transform: translateY(-14px);
+    box-shadow: 0 22px 45px rgba(14, 43, 40, 0.18);
+}
+
+.service-card:hover .service-image-placeholder,
+.service-card:hover .service-img {
+    transform: scale(1.05);
+}
+
+.service-image-placeholder,
+.service-img {
+    transition: transform 0.35s ease;
+}
+
+.service-card h3 {
+    transition: color 0.35s ease;
+}
+
+.service-card:hover h3 {
+    color: #168018;
+}
+
+.service-card {
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: translateY(-18px) scale(1.02);
+    box-shadow: 0 28px 55px rgba(14, 43, 40, 0.22);
+}
+
+/* Fix Why Choose Us dark section text color */
+.why-section,
+.why-section h2,
+.why-section h3,
+.why-section p,
+.why-section .section-small-title {
+    color: #ffffff !important;
+}
+
+.why-section .why-item p {
+    color: #e8f1ee !important;
+}
+
+.why-section .why-icon {
+    color: #168018 !important;
+}
+
+/* Hero Button Animations */
+.hero-buttons .btn {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease, background-color 0.35s ease, color 0.35s ease;
+}
+
+.hero-buttons .btn:hover {
+    transform: translateY(-6px) scale(1.04);
+}
+
+.hero-buttons .btn-green:hover {
+    box-shadow: 0 18px 35px rgba(22, 128, 24, 0.45);
+    background-color: #0e6411;
+}
+
+.hero-buttons .btn-outline {
+    z-index: 1;
+}
+
+.hero-buttons .btn-outline::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #ffffff;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s ease;
+    z-index: -1;
+}
+
+.hero-buttons .btn-outline:hover::before {
+    transform: scaleX(1);
+}
+
+.hero-buttons .btn-outline:hover {
+    color: #168018;
+    border-color: #ffffff;
+    box-shadow: 0 18px 35px rgba(255, 255, 255, 0.25);
+}
+
+.hero-buttons .btn::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -80%;
+    width: 55%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255, 255, 255, 0.45),
+        transparent
+    );
+    transform: skewX(-20deg);
+    transition: left 0.65s ease;
+}
+
+.hero-buttons .btn:hover::after {
+    left: 130%;
+}
+
+/* CTA Get Started Button Animation */
+.cta-section .btn,
+.cta-section .btn-green,
+.cta-section .hero-btn,
+.cta-section a {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.35s ease, box-shadow 0.35s ease, background-color 0.35s ease;
+}
+
+.cta-section .btn:hover,
+.cta-section .btn-green:hover,
+.cta-section .hero-btn:hover,
+.cta-section a:hover {
+    transform: translateY(-7px) scale(1.04);
+    background-color: #0e6411;
+    box-shadow: 0 20px 45px rgba(22, 128, 24, 0.45);
+}
+
+.cta-section .btn::after,
+.cta-section .btn-green::after,
+.cta-section .hero-btn::after,
+.cta-section a::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -80%;
+    width: 55%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255, 255, 255, 0.45),
+        transparent
+    );
+    transform: skewX(-20deg);
+    transition: left 0.7s ease;
+}
+
+.cta-section .btn:hover::after,
+.cta-section .btn-green:hover::after,
+.cta-section .hero-btn:hover::after,
+.cta-section a:hover::after {
+    left: 130%;
+}
+
+.cta-section .btn-green,
+.cta-section .hero-btn {
+    animation: ctaPulse 2.8s ease-in-out infinite;
+}
+
+@keyframes ctaPulse {
+    0% {
+        box-shadow: 0 0 0 rgba(22, 128, 24, 0.4);
+    }
+
+    50% {
+        box-shadow: 0 0 32px rgba(22, 128, 24, 0.42);
+    }
+
+    100% {
+        box-shadow: 0 0 0 rgba(22, 128, 24, 0.4);
+    }
+}
+
+/* Exact About Image Sizes */
+.about-images {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 32px !important;
+}
+
+.about-img {
+    width: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    border-radius: 24px !important;
+    display: block !important;
+}
+
+.about-img-small {
+    height: 260px !important;
+}
+
+.about-img-large {
+    height: 360px !important;
+}
+
+.about-img-large {
+    height: 330px !important;
+}
+
+.why-img {
+    width: 100%;
+    height: 620px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 26px;
+    display: block;
+}
